@@ -116,7 +116,26 @@ async function cargar(idHistoria) {
     return acciones;
   }
 
-  await mostrar(false);
+  function avisoContenido() {
+    const articulo = document.createElement("article");
+    const marca = document.createElement("p");
+    marca.className = "marca-aviso";
+    marca.textContent = "Aviso de contenido";
+    const texto = document.createElement("p");
+    texto.className = "escena";
+    texto.textContent = "Esta historia tiene temas adultos insinuados. No tiene contenido sexual explícito.";
+    const acciones = document.createElement("div");
+    acciones.className = "cierre";
+    const entrar = document.createElement("button");
+    entrar.type = "button";
+    entrar.textContent = "Entrar a la historia";
+    entrar.addEventListener("click", () => mostrar(true));
+    acciones.append(entrar, enlaceInicio("Volver al inicio"));
+    articulo.append(cabecera(historia.etiqueta), encabezado(historia.titulo), marca, texto, acciones);
+    app.replaceChildren(articulo);
+  }
+
+  avisoContenido();
 }
 
 function cabecera(etiqueta) {

@@ -13,7 +13,7 @@ Hoy el texto y las imágenes salen de archivos del repositorio. `js/texto.js` y 
 3. Agrega `"mi-relato"` en `historias/indice.json`.
 4. Si hace falta una imagen nueva, guarda un SVG en `img/` (menos de 500 KB) y usa ese nombre en `imagen`, con su `alt`.
 
-La portada lee el índice y muestra `titulo`, `resumen` y `etiqueta`. La historia abre en `/leer/?historia=mi-relato`.
+La portada lee el índice y muestra `titulo`, `resumen` y `etiqueta`. La historia abre en `/leer/?historia=mi-relato`. Antes de la primera escena, el lector muestra un aviso de contenido (temas adultos insinuados).
 
 ### Escenas
 

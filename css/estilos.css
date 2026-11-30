@@ -79,6 +79,7 @@ a {
 .etiqueta,
 .numero,
 .marca-final,
+.marca-aviso,
 .accion,
 .cierre button,
 .cierre a,
@@ -293,7 +294,8 @@ figure img {
   min-width: 0;
 }
 
-.marca-final {
+.marca-final,
+.marca-aviso {
   margin-top: 1.45rem;
   color: var(--arcilla);
   font-size: 0.75rem;
@@ -377,4 +379,8 @@ figure img {
   .escena {
     font-size: 1.28rem;
   }
+}
+
+.marca-aviso + .escena {
+  margin-top: 0.4rem;
 }
